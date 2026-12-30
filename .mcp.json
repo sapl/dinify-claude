@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dinify": {
+      "type": "http",
+      "url": "https://app.dinify.me/mcp"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "dinify",
+  "version": "1.1.0",
+  "description": "Compare ready meals, meal kits and home cooks in the family’s area, then plan dinners and manage a shared grocery list in Dinify.",
+  "author": {
+    "name": "Stanislav Borisychev",
+    "email": "hello@dinify.me",
+    "url": "https://www.dinify.me/en/about"
+  },
+  "homepage": "https://www.dinify.me/en",
+  "keywords": [
+    "family",
+    "meal-planning",
+    "ready-meals",
+    "meal-kits",
+    "home-cooks",
+    "groceries"
+  ],
+  "privacyPolicyUrl": "https://www.dinify.me/en/privacy",
+  "icon": "./assets/dinify-icon.png",
+  "displayName": "Dinify",
+  "documentationUrl": "https://www.dinify.me/en/faq",
+  "supportUrl": "https://www.dinify.me/en/contact",
+  "termsOfServiceUrl": "https://www.dinify.me/en/terms",
+  "network": {
+    "hosts": [
+      "app.dinify.me"
+    ]
+  }
+}
