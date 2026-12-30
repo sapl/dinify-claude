@@ -1,7 +1,7 @@
 {
   "name": "dinify",
   "version": "1.1.0",
-  "description": "Compare ready meals, meal kits and home cooks in the family’s area, then plan dinners and manage a shared grocery list in Dinify.",
+  "description": "Plan family dinners around saved recipes and preferences, cook once for two nights and share a grocery list in Dinify.",
   "author": {
     "name": "Stanislav Borisychev",
     "email": "hello@dinify.me",
@@ -11,9 +11,8 @@
   "keywords": [
     "family",
     "meal-planning",
-    "ready-meals",
-    "meal-kits",
-    "home-cooks",
+    "recipes",
+    "leftovers",
     "groceries"
   ],
   "privacyPolicyUrl": "https://www.dinify.me/en/privacy",
